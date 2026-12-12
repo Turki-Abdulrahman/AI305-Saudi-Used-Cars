@@ -1,0 +1,4 @@
+-r requirements.txt
+matplotlib==3.10.8
+ipython==9.19.1
+jupyterlab>=4,<5

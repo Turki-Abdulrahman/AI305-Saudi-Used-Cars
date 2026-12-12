@@ -1,0 +1,55 @@
+UTC 20261212T104228Z
+Image sha256:a2331713de28817e00ab0edb5efad62720d2b5d7140c3af7f9f55b9d96875581
+Container 3647856a3fbbe43b0d66fd61a0ca096a39ad8495b66cb79d31de4043172b84ed
+test_manual (__main__.Endpoints.test_manual) ... ok
+test_model_parity (__main__.Endpoints.test_model_parity) ... ok
+test_rejections (__main__.Endpoints.test_rejections) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.015s
+
+OK
+price original {'price_sar': 124908.45}
+price omitted {'price_sar': 102943.22}
+price explicit null {'price_sar': 122513.61}
+price unknown type {'price_sar': 141210.06}
+gear original {'gear_type': 'Automatic'}
+gear omitted {'gear_type': 'Automatic'}
+gear explicit null {'gear_type': 'Automatic'}
+gear unknown type {'gear_type': 'Automatic'}
+
+Docker logs
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:41828 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41830 - "POST /predict/gear HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41838 - "POST /predict/price HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41852 - "POST /predict/price HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41856 - "POST /predict/price HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41872 - "POST /predict/price HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41886 - "POST /predict/gear HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41890 - "POST /predict/gear HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41900 - "POST /predict/gear HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41902 - "POST /predict/gear HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41908 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41916 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41932 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41934 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41946 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41958 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41966 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41980 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41982 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41988 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:41996 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42002 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42010 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42012 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42020 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42024 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42032 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42044 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42048 - "POST /predict/gear HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:42050 - "POST /predict/price HTTP/1.1" 422 Unprocessable Entity

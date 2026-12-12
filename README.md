@@ -31,7 +31,7 @@ The notebooks should be executed in numerical order from Task 1 through Task 3.
 
 ## Run the two routes
 
-No CSV or retraining is needed. Only load trusted joblib files. Use Docker Desktop in Linux container mode or Docker Engine. From the root run `python verify_docker.py` with Docker started. It builds an image, starts a private container, streams tests into the container, checks both routes and prints Docker logs. It removes the temporary container and writes timestamped evidence after success. The original run recorded 9 successes and 20 intentional validation errors. The image includes only the two deployed models.
+No CSV or retraining is needed. Only load trusted joblib files. Use Docker Desktop in Linux container mode or Docker Engine. Ensure Docker Desktop or Docker Engine is running before executing the verification script. From the root run `python verify_docker.py`. It builds an image, starts a private container, streams tests into the container, checks both routes and prints Docker logs. It removes the temporary container and writes timestamped evidence after success. The original run recorded 9 successes and 20 intentional validation errors. The image includes only the two deployed models.
 
 For an interactive demo use a free host port 8000.
 

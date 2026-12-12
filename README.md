@@ -22,6 +22,7 @@ Estimate a positive advertised price and classify transmission or equipment leve
 The last cells of earlier notebooks reflect milestones when those notebooks were closed. All four technical tasks are complete. The assignment report and slides are separate deliverables.
 
 ## Reproduce the analysis
+The notebooks should be executed in numerical order from Task 1 through Task 3.
 
 1. Obtain the English **UsedCarsSA_Unclean_EN.csv** from the [dataset by turkibintalib](https://www.kaggle.com/datasets/turkibintalib/saudi-arabia-used-cars-dataset) or use the original course copy. Optional KaggleHub call after installing kagglehub: `kagglehub.dataset_download("turkibintalib/saudi-arabia-used-cars-dataset")`. Put the original bytes in `data/UsedCarsSA_Unclean_EN.csv`. Do not resave in Excel. The notebooks check 8,248 rows and 15 fields. SHA-256 must be `38478d5942120c23640103c71a8cca5a0ab245664f351422f30cc8e928d4c185`. If it differs, recover the matching original. The CSV is excluded from version control.
 2. Use Python 3.12 (tested with 3.12.16). From the repository root create a virtual environment with `python -m venv .venv`. Activate with `.venv\Scripts\activate.bat` in Windows Command Prompt or `source .venv/bin/activate` on macOS/Linux.
